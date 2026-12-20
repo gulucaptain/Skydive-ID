@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.dylib binary
+*.onnx binary
+*.icns binary
+*.png binary
+Vendor/** linguist-vendored
+Vendor/** -text
